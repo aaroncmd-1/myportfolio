@@ -3,123 +3,124 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anikwento — Case Study | Aaron Jay Dalawampu</title>
-<meta name="description" content="Case study: Anikwento, an AI-powered storytelling platform, by Aaron Jay Dalawampu.">
+<title>AniKwento — Case Study | Aaron Jay V. Dalawampu</title>
+<meta name="description" content="Case study: AniKwento, an AI-powered educational storytelling platform, by Aaron Jay V. Dalawampu.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Josefin+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-<!-- ============ NAVBAR ============ -->
-<nav class="navbar" id="navbar">
-  <a href="index.html#top" class="logo">AJ<span class="accent">.</span></a>
+<nav class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a href="index.html#top" class="brand">
+      <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <path d="M24 2 45 13v22L24 46 3 35V13L24 2Z" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M24 9 38 17v14L24 39 10 31V17L24 9Z" stroke="currentColor" stroke-width="0.7" opacity="0.55"/>
+        <path d="m24 15 9 9-9 9-9-9 9-9Z" fill="currentColor"/>
+        <path d="M24 0v6M24 42v6M0 24h6M42 24h6" stroke="currentColor" stroke-width="1"/>
+      </svg>
+      <span class="brand-text"><strong>AARON JAY</strong><small>CASE FILE / 001</small></span>
+    </a>
 
-  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
-    <span></span><span></span>
-  </button>
+    <p class="topbar-note">AniKwento case study.<br>AI-powered storytelling for early education.</p>
 
-  <div class="nav-links" id="navLinks">
-    <a href="index.html#work">← Back to</a>
-    <a href="index.html#work">Portfolio</a>
+    <a class="topbar-cta" href="index.html#work">BACK TO PORTFOLIO <span aria-hidden="true">↗</span></a>
   </div>
-
-  <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
 </nav>
 
 <main id="main">
 
-  <!-- ============ CASE STUDY HEADER ============ -->
-  <header id="top" class="section">
-    <span class="mono tag">Capstone Project</span>
-    <h1 style="margin-top:16px; font-size:clamp(36px, 6vw, 56px);">AniKwento: AI-Powered Tales</h1>
-    <p class="lead" style="margin-top:16px; max-width:60ch;">AI-powered storytelling platform for kindergarten education.</p>
+  <!-- ============ CASE STUDY HERO ============ -->
+  <header id="top" class="cs-hero">
+    <span class="kicker">CASE FILE 01 / CAPSTONE PROJECT</span>
+    <h1>AniKwento</h1>
+    <p class="cs-subtitle">AI-powered storytelling for kindergarten classrooms.</p>
 
-    <div class="cs-meta">
-      <div>
-        <span class="mono cs-meta-label">Role</span>
-        <span>Frontend Developer, Documentation & UI Quality Assurance</span>
-      </div>
-      <div>
-        <span class="mono cs-meta-label">Timeline</span>
-        <span>Capstone project, 2025–2026</span>
-      </div>
-      <div>
-        <span class="mono cs-meta-label">Tools</span>
-        <span>Figma, HTML, CSS, JavaScript, Laravel, MySQL</span>
-      </div>
+    <div class="cs-meta-grid">
+      <div><span class="kicker">ROLE</span><p>System Development, Database Design, Documentation &amp; Quality Assurance</p></div>
+      <div><span class="kicker">TIMELINE</span><p>Academic capstone, June 2024 – June 2026</p></div>
+      <div><span class="kicker">TOOLS</span><p>HTML, CSS, JavaScript, PHP, SQL, Figma</p></div>
+    </div>
+
+    <div class="cs-gallery">
+      <button class="gallery-item gallery-main" type="button" data-lightbox-group="case-anikwento" data-full="images/anikwento.jpg" data-caption="AniKwento — AI-powered storytelling platform" aria-label="Expand AniKwento image 1">
+        <img src="images/anikwento.jpg" alt="AniKwento preview 1"><span class="expand-tag">EXPAND ↗</span>
+      </button>
+      <button class="gallery-item" type="button" data-lightbox-group="case-anikwento" data-full="images/anikwento2.jpg" data-caption="AniKwento — interface preview 2" aria-label="Expand AniKwento image 2"><img src="images/anikwento2.jpg" alt="AniKwento preview 2" loading="lazy"></button>
+      <button class="gallery-item" type="button" data-lightbox-group="case-anikwento" data-full="images/anikwento3.jpg" data-caption="AniKwento — interface preview 3" aria-label="Expand AniKwento image 3"><img src="images/anikwento3.jpg" alt="AniKwento preview 3" loading="lazy"></button>
+      <button class="gallery-item" type="button" data-lightbox-group="case-anikwento" data-full="images/anikwento4.jpg" data-caption="AniKwento — interface preview 4" aria-label="Expand AniKwento image 4"><img src="images/anikwento4.jpg" alt="AniKwento preview 4" loading="lazy"></button>
+      <button class="gallery-item" type="button" data-lightbox-group="case-anikwento" data-full="images/anikwento5.jpg" data-caption="AniKwento — interface preview 5" aria-label="Expand AniKwento image 5"><img src="images/anikwento5.jpg" alt="AniKwento preview 5" loading="lazy"></button>
     </div>
   </header>
 
-  <section class="section">
-    <div class="section-header">
-      <span class="mono accent">01</span>
+  <section class="chapter" data-accent="cyan" data-no="01">
+    <div class="chapter-head" data-reveal>
+      <p class="chapter-eyebrow"><span class="chapter-no">01</span><span class="chapter-dash" aria-hidden="true"></span><span class="chapter-label">CONTEXT</span></p>
       <h2>Overview</h2>
     </div>
-    <p class="cs-copy">AniKwento is an AI-powered storytelling platform designed to help kindergarten teachers create engaging, personalized learning experiences. By combining generative AI, interactive storytelling, and teacher-friendly customization tools, the platform transforms traditional storytelling into a more immersive classroom activity that promotes literacy, creativity, and student participation.</p>
+    <p class="cs-copy" data-reveal>AniKwento is an AI-powered educational storytelling platform designed to support teachers and students through interactive, AI-generated stories. It combines generative AI, interactive storytelling, and teacher-friendly customization tools to turn traditional storytelling into a more engaging classroom activity that promotes literacy, creativity, and student participation.</p>
   </section>
 
-  <section class="section">
-    <div class="section-header">
-      <span class="mono accent">02</span>
+  <section class="chapter" data-accent="orange" data-no="02">
+    <div class="chapter-head" data-reveal>
+      <p class="chapter-eyebrow"><span class="chapter-no">02</span><span class="chapter-dash" aria-hidden="true"></span><span class="chapter-label">THE GAP</span></p>
       <h2>The Problem</h2>
     </div>
-    <p class="cs-copy">Young learners are increasingly drawn to digital content, making it more challenging for teachers to capture and maintain their attention through traditional storytelling methods. At the same time, creating engaging and age-appropriate lesson materials requires significant preparation time.</p>
+    <p class="cs-copy" data-reveal>Young learners are increasingly drawn to digital content, making it more challenging for teachers to capture and maintain their attention through traditional storytelling methods. At the same time, creating engaging and age-appropriate lesson materials requires significant preparation time.</p>
   </section>
 
-  <section class="section">
-    <div class="section-header">
-      <span class="mono accent">03</span>
+  <section class="chapter" data-accent="green" data-no="03">
+    <div class="chapter-head" data-reveal>
+      <p class="chapter-eyebrow"><span class="chapter-no">03</span><span class="chapter-dash" aria-hidden="true"></span><span class="chapter-label">THE BUILD</span></p>
       <h2>The Solution</h2>
     </div>
-    <p class="cs-copy">AniKwento enables teachers to generate personalized stories using AI, customize narration and classroom activities, and deliver interactive storytelling sessions through an intuitive web application. The platform helps educators create meaningful learning experiences while reducing lesson preparation time.</p>
+    <p class="cs-copy" data-reveal>AniKwento enables teachers to generate personalized stories using AI, customize narration and classroom activities, and deliver interactive storytelling sessions through an intuitive web application. The platform helps educators create meaningful learning experiences while reducing lesson preparation time.</p>
   </section>
 
-  <section class="section">
-    <div class="section-header">
-      <span class="mono accent">04</span>
+  <section class="chapter" data-accent="yellow" data-no="04">
+    <div class="chapter-head" data-reveal>
+      <p class="chapter-eyebrow"><span class="chapter-no">04</span><span class="chapter-dash" aria-hidden="true"></span><span class="chapter-label">MY PART</span></p>
       <h2>My Role</h2>
     </div>
-    <p class="cs-copy"><strong>Team Capstone Project</strong></p>
-    <p class="cs-copy">My primary contributions focused on frontend development, documentation, UI implementation, and design quality assurance.</p>
-    <ul class="cs-copy" style="margin-top:12px; padding-left:20px;">
-      <li>Developed and implemented frontend interfaces for key parts of the platform.</li>
-      <li>Assisted in translating UI designs into responsive web pages.</li>
-      <li>Contributed to design quality assurance by reviewing interface consistency and usability.</li>
-      <li>Prepared and maintained project documentation throughout development.</li>
-      <li>Collaborated closely with the team during the design and development process.</li>
-    </ul>
+    <div data-reveal>
+      <p class="cs-copy"><strong>Team Capstone Project</strong></p>
+      <p class="cs-copy">My responsibilities covered system development, system design, database design, technical documentation, and quality assurance.</p>
+      <ul class="cs-list">
+        <li>Developed frontend features for the Teacher Profiles module using HTML, CSS, JavaScript, and PHP.</li>
+        <li>Designed relational database structures to support the platform's data management requirements.</li>
+        <li>Created ER diagrams, UML diagrams, and process flowcharts for system documentation.</li>
+        <li>Participated in software testing and quality assurance activities to improve functionality and reliability.</li>
+        <li>Applied Agile/Scrum and Waterfall methodologies during project planning and development.</li>
+        <li>Collaborated with the team throughout design, development, and documentation.</li>
+      </ul>
+    </div>
   </section>
 
-  <section class="section">
-    <div class="section-header">
-      <span class="mono accent">05</span>
+  <section class="chapter" data-accent="cyan" data-no="05">
+    <div class="chapter-head" data-reveal>
+      <p class="chapter-eyebrow"><span class="chapter-no">05</span><span class="chapter-dash" aria-hidden="true"></span><span class="chapter-label">THE STACK</span></p>
       <h2>Technologies Used</h2>
     </div>
-    <ul class="cs-copy" style="margin-top:12px; padding-left:20px;">
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-      <li>Figma</li>
-      <li>Laravel</li>
-      <li>MySQL</li>
-      <li>OpenRouter AI</li>
-      <li>ElevenLabs</li>
-      <li>Fal.ai</li>
+    <ul class="cs-list" data-reveal>
+      <li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>SQL</li>
+      <li>Figma</li><li>Laravel</li><li>MySQL</li><li>OpenRouter AI</li><li>ElevenLabs</li><li>Fal.ai</li>
     </ul>
   </section>
 
-  <section class="section">
-    <div class="section-header">
-      <span class="mono accent">06</span>
+  <section class="chapter" data-accent="green" data-no="06">
+    <div class="chapter-head" data-reveal>
+      <p class="chapter-eyebrow"><span class="chapter-no">06</span><span class="chapter-dash" aria-hidden="true"></span><span class="chapter-label">THE FEATURES</span></p>
       <h2>Key Features</h2>
     </div>
-    <ul class="cs-copy" style="margin-top:12px; padding-left:20px;">
+    <ul class="cs-list" data-reveal>
       <li>AI-generated educational stories</li>
       <li>Story customization with teacher prompts</li>
       <li>Voice narration options</li>
@@ -130,39 +131,60 @@
     </ul>
   </section>
 
-  <section class="section">
-    <div class="section-header">
-      <span class="mono accent">07</span>
+  <section class="chapter" data-accent="orange" data-no="07">
+    <div class="chapter-head" data-reveal>
+      <p class="chapter-eyebrow"><span class="chapter-no">07</span><span class="chapter-dash" aria-hidden="true"></span><span class="chapter-label">THE FRICTION</span></p>
       <h2>Challenges</h2>
     </div>
-    <p class="cs-copy">One of the biggest challenges was designing an interface that remained simple and intuitive for teachers while supporting multiple AI-powered customization features. We also had to balance usability with the limitations of AI services and third-party APIs during development.</p>
+    <p class="cs-copy" data-reveal>One of the biggest challenges was designing an interface that remained simple and intuitive for teachers while supporting multiple AI-powered customization features. We also had to balance usability with the limitations of AI services and third-party APIs during development.</p>
   </section>
 
-  <section class="section">
-    <div class="section-header">
-      <span class="mono accent">08</span>
+  <section class="chapter" data-accent="yellow" data-no="08">
+    <div class="chapter-head" data-reveal>
+      <p class="chapter-eyebrow"><span class="chapter-no">08</span><span class="chapter-dash" aria-hidden="true"></span><span class="chapter-label">THE RESULT</span></p>
       <h2>Outcome</h2>
     </div>
-    <p class="cs-copy">AniKwento was successfully developed as our capstone project and demonstrated how AI can support early childhood education through personalized storytelling. The project showcased how thoughtful interface design and modern web technologies can create engaging digital learning experiences for both teachers and students.</p>
+    <p class="cs-copy" data-reveal>AniKwento was successfully developed as our capstone project and earned 3rd place at the Hack the Future — Smart Batangas Province Hackathon. It demonstrated how AI can support early childhood education through personalized storytelling, and how thoughtful interface design and modern web technologies can create engaging digital learning experiences for both teachers and students.</p>
   </section>
 
-  <section class="section">
-    <div class="section-header">
-      <span class="mono accent">09</span>
+  <section class="chapter" data-accent="cyan" data-no="09">
+    <div class="chapter-head" data-reveal>
+      <p class="chapter-eyebrow"><span class="chapter-no">09</span><span class="chapter-dash" aria-hidden="true"></span><span class="chapter-label">THE DEBRIEF</span></p>
       <h2>What I Learned</h2>
     </div>
-    <p class="cs-copy">Working on AniKwento strengthened my experience in frontend development, UI implementation, and collaborative software development. It also taught me the importance of designing for real users, maintaining interface consistency, and working effectively within a multidisciplinary team to deliver a complete product.</p>
+    <p class="cs-copy" data-reveal>Working on AniKwento strengthened my experience in system development, database design, documentation, and quality assurance. It taught me how to carry a feature from requirements and data modeling through implementation and testing, and how much clear ER/UML documentation helps a team reason about the system. Working across Agile/Scrum and Waterfall also taught me to adapt the process to the problem.</p>
   </section>
 
-  <a class="btn-outline" href="index.html#work" style="display:inline-block; margin:0 0 60px;">← Back to all projects</a>
+  <div class="cs-back-wrap">
+    <a class="btn btn-outline cs-back" href="index.html#work">← BACK TO ALL PROJECTS</a>
+  </div>
 
 </main>
 
 <footer class="footer">
-  <span>©2026 Aaron Jay Dalawampu — Designed &amp; developed by me</span>
-  <a href="index.html#top" class="back-to-top mono">Back to portfolio ↑</a>
+  <div class="footer-brand">
+    <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      <path d="M24 2 45 13v22L24 46 3 35V13L24 2Z" stroke="currentColor" stroke-width="1.3"/>
+      <path d="m24 15 9 9-9 9-9-9 9-9Z" fill="currentColor"/>
+    </svg>
+    <span>©2026 Aaron Jay V. Dalawampu<br>Designed &amp; developed by me.</span>
+  </div>
+  <span class="footer-end">CASE FILE CLOSED / 001</span>
+  <a href="index.html#top" class="back-to-top">BACK TO PORTFOLIO ↑</a>
 </footer>
 
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Close image viewer">×</button>
+  <button class="lightbox-nav lightbox-prev" type="button" id="lightboxPrev" aria-label="Previous image">‹</button>
+  <figure class="lightbox-figure">
+    <img id="lightboxImg" src="" alt="">
+    <figcaption id="lightboxCaption"></figcaption>
+  </figure>
+  <button class="lightbox-nav lightbox-next" type="button" id="lightboxNext" aria-label="Next image">›</button>
+  <span class="lightbox-count" id="lightboxCount">01 / 01</span>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="script.js"></script>
 </body>
 </html>
