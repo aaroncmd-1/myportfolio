@@ -939,91 +939,6 @@ html:not(.js) .tour-rail {
 .stat-pop li span { font-size: 10px; letter-spacing: 0.02em; line-height: 1.4; color: var(--cream-60); }
 
 /* =========================================================
-   RECOGNITION
-   ========================================================= */
-.recognition {
-  display: grid;
-  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-  gap: clamp(24px, 4vw, 54px);
-  align-items: center;
-  margin-top: clamp(34px, 4vw, 56px);
-  padding-top: clamp(28px, 3vw, 40px);
-  border-top: 1px solid var(--line);
-}
-.recognition-media {
-  position: relative;
-  padding: 10px;
-  border: 1px solid var(--line-strong);
-  background: #0b0b0b;
-  box-shadow: 10px 10px 0 rgba(255, 225, 77, 0.1);
-}
-.recognition-media::before {
-  content: "";
-  position: absolute;
-  inset: 6px;
-  border: 1px solid rgba(255, 225, 77, 0.22);
-  pointer-events: none;
-  z-index: 1;
-}
-.recognition-media img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  object-position: center;
-  filter: saturate(0.88) contrast(1.05) brightness(0.92);
-}
-.recognition-media figcaption {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 10px 2px 0;
-  font-size: 8px;
-  letter-spacing: 0.18em;
-  color: var(--cream-60);
-}
-.recognition-copy .kicker { color: var(--yellow); }
-.award-rank { display: flex; align-items: baseline; gap: 14px; margin: 14px 0 12px; }
-.award-num {
-  font-family: var(--font-display);
-  font-size: clamp(58px, 7vw, 92px);
-  font-weight: 600;
-  line-height: 0.78;
-  color: var(--yellow);
-}
-.award-num sup { font-size: 0.32em; letter-spacing: 0.06em; vertical-align: super; }
-.award-word {
-  font-family: var(--font-display);
-  font-size: clamp(15px, 1.8vw, 22px);
-  letter-spacing: 0.32em;
-  color: var(--cream);
-}
-.recognition-copy h3 {
-  font-family: var(--font-display);
-  font-size: clamp(22px, 2.6vw, 34px);
-  font-weight: 500;
-  line-height: 1.05;
-  text-transform: uppercase;
-  color: var(--cream);
-  margin-bottom: 12px;
-}
-.recognition-copy > p {
-  max-width: 56ch;
-  font-size: 16px;
-  line-height: 1.7;
-  color: var(--cream-60);
-}
-.award-facts {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-  margin: 22px 0 24px;
-}
-.award-facts > div { border-top: 1px solid var(--line); padding-top: 10px; }
-.award-facts dt { font-size: 8px; letter-spacing: 0.2em; color: var(--yellow); margin-bottom: 4px; }
-.award-facts dd { font-size: 13px; line-height: 1.35; color: var(--cream-70); }
-
-/* =========================================================
    SKILLS
    ========================================================= */
 .loadout-grid {
@@ -1224,6 +1139,17 @@ html:not(.js) .tour-rail {
   top: 4px;
   font-size: 7px;
   color: var(--green);
+}
+.hl-badge {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 2px 6px;
+  border: 1px solid rgba(255, 225, 77, 0.4);
+  font-size: 8px;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  color: var(--yellow);
+  vertical-align: 1px;
 }
 
 .exp-list { list-style: none; margin-top: 22px; }
@@ -1753,7 +1679,6 @@ body.lightbox-open { overflow: hidden; }
   .hero-art { justify-self: start; width: min(100%, 460px); margin-top: 12px; }
   .hero h1 { font-size: clamp(40px, 8.5vw, 76px); }
   .about-facts { grid-template-columns: 1fr; gap: 26px; }
-  .recognition { grid-template-columns: 1fr; gap: 28px; }
   .tech-item { flex-basis: calc(33.333% - 1px); }
   .edu-exp { grid-template-columns: 1fr; gap: 36px; }
   .edu-exp::before { display: none; }
@@ -1777,7 +1702,6 @@ body.lightbox-open { overflow: hidden; }
   .chapter-desc { font-size: 16px; }
   .meta-list { grid-template-columns: 1fr; }
   .tech-item { flex-basis: calc(50% - 1px); }
-  .award-facts { grid-template-columns: 1fr 1fr; }
   .loadout-grid { grid-template-columns: 1fr; }
   .case-head h3 { font-size: clamp(26px, 7.5vw, 42px); }
   .gallery-thumbs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -1805,7 +1729,6 @@ body.lightbox-open { overflow: hidden; }
   .hero-actions { flex-direction: column; align-items: stretch; }
   .btn { justify-content: space-between; }
   .hero-status { gap: 8px; font-size: 8px; }
-  .recognition-media figcaption { flex-direction: column; gap: 4px; }
   .tech-item { padding: 15px 16px; gap: 11px; }
   .hero-art { padding: 24px 18px; }
   .floating-card { display: none; }
