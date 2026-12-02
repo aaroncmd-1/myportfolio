@@ -21,19 +21,17 @@
 <!-- ============ TOP BAR ============ -->
 <nav class="topbar" id="topbar">
   <div class="topbar-inner">
-    <a href="#top" class="brand">
+    <a href="#top" class="brand" aria-label="AJ — Aaron Jay Dalawampu, back to top">
       <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
         <path d="M24 2 45 13v22L24 46 3 35V13L24 2Z" stroke="currentColor" stroke-width="1.3"/>
-        <path d="M24 9 38 17v14L24 39 10 31V17L24 9Z" stroke="currentColor" stroke-width="0.7" opacity="0.55"/>
-        <path d="m24 15 9 9-9 9-9-9 9-9Z" fill="currentColor"/>
+        <text x="24" y="29.5" text-anchor="middle" font-family="'Josefin Sans', sans-serif" font-size="14" font-weight="600" letter-spacing="0.5" style="fill:var(--cream)">AJ</text>
         <path d="M24 0v6M24 42v6M0 24h6M42 24h6" stroke="currentColor" stroke-width="1"/>
       </svg>
-      <span class="brand-text"><strong>AARON JAY</strong><small>DALAWAMPU / PORTFOLIO</small></span>
     </a>
 
     <p class="topbar-note">Portfolio in active development.<br>Available for development, QA &amp; analyst-adjacent roles.</p>
 
-    <a class="topbar-cta" href="#contact">OPEN CHANNEL <span aria-hidden="true">↗</span></a>
+    <a class="topbar-cta" href="#contact">CONTACT ME <span aria-hidden="true">↗</span></a>
   </div>
 </nav>
 
@@ -45,7 +43,7 @@
   <a href="#experience" data-rail="experience"><span>03</span><em>Background</em></a>
   <a href="#work" data-rail="work"><span>04</span><em>Selected Work</em></a>
   <a href="#certifications" data-rail="certifications"><span>05</span><em>Commendations</em></a>
-  <a href="#contact" data-rail="contact"><span>06</span><em>Open Channel</em></a>
+  <a href="#contact" data-rail="contact"><span>06</span><em>Contact Me</em></a>
 </aside>
 
 <main id="main">
@@ -207,9 +205,67 @@
       </dl>
 
       <div class="stat-row" aria-label="By the numbers">
-        <div class="stat"><strong>02</strong><span>PROJECTS</span></div>
-        <div class="stat"><strong>04</strong><span>SKILL AREAS</span></div>
-        <div class="stat"><strong>09</strong><span>CERTIFICATIONS</span></div>
+        <div class="stat" tabindex="0">
+          <span class="stat-hint" aria-hidden="true">+</span>
+          <strong>02</strong><span>PROJECTS</span>
+          <div class="stat-pop">
+            <p class="stat-pop-title">PROJECTS</p>
+            <ul>
+              <li><strong>AniKwento</strong><span>AI storytelling capstone</span></li>
+              <li><strong>IDEase</strong><span>ID card management system</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="stat" tabindex="0">
+          <span class="stat-hint" aria-hidden="true">+</span>
+          <strong>04</strong><span>SKILL AREAS</span>
+          <div class="stat-pop">
+            <p class="stat-pop-title">SKILL AREAS</p>
+            <ul>
+              <li><strong>Development</strong><span>HTML, CSS, JS, PHP</span></li>
+              <li><strong>Data &amp; Analysis</strong><span>SQL, ERD, validation</span></li>
+              <li><strong>Quality Assurance</strong><span>Testing &amp; defect reports</span></li>
+              <li><strong>Systems &amp; Docs</strong><span>UML, flows, requirements</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="stat" tabindex="0">
+          <span class="stat-hint" aria-hidden="true">+</span>
+          <strong>09</strong><span>CERTIFICATIONS</span>
+          <div class="stat-pop">
+            <p class="stat-pop-title">CERTIFICATIONS</p>
+            <ul>
+              <li><strong>AWS</strong><span>4 credentials</span></li>
+              <li><strong>Cisco</strong><span>2 credentials</span></li>
+              <li><strong>Google</strong><span>2 credentials</span></li>
+              <li><strong>CompTIA</strong><span>1 credential</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="recognition" data-reveal>
+      <figure class="recognition-media">
+        <!-- Swap this still for the hackathon event photo when available. -->
+        <img src="images/anikwento-hero.jpg" alt="AniKwento: AI-Powered Tales landing page" loading="lazy" decoding="async">
+        <figcaption><span>PROJECT STILL / 001</span><span>ANIKWENTO: AI-POWERED TALES</span></figcaption>
+      </figure>
+
+      <div class="recognition-copy">
+        <p class="kicker">RECOGNITION / HACKATHON</p>
+        <div class="award-rank" aria-label="Third place">
+          <span class="award-num">3<sup>RD</sup></span>
+          <span class="award-word">PLACE</span>
+        </div>
+        <h3>Hack the Future — Smart Batangas Province Hackathon</h3>
+        <p>Our capstone team placed third with <strong>AniKwento: AI-Powered Tales</strong>, an AI storytelling platform built for grade school classrooms. The award recognized the working prototype and the system design behind it.</p>
+        <dl class="award-facts">
+          <div><dt>PROJECT</dt><dd>AniKwento: AI-Powered Tales</dd></div>
+          <div><dt>TEAM</dt><dd>Capstone team</dd></div>
+          <div><dt>RESULT</dt><dd>3rd Place</dd></div>
+        </dl>
+        <a class="btn btn-outline btn-small" href="case-study-anikwento.html">READ THE CASE STUDY <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>
@@ -306,7 +362,7 @@
         <div class="highlights">
           <span class="column-label">HIGHLIGHTS</span>
           <ul>
-            <li>Capstone: AniKwento — an AI-powered educational storytelling platform.</li>
+            <li>Capstone: AniKwento: AI-Powered Tales — an AI-powered educational storytelling platform.</li>
             <li>Internship: IDEase — frontend development and QA for Records Management.</li>
             <li>3rd place: Hack the Future — Smart Batangas Province Hackathon (capstone team).</li>
             <li>Certifications: 9 credentials across AWS, Cisco, Google, and CompTIA.</li>
@@ -358,30 +414,30 @@
       <article class="case-file" data-reveal>
         <header class="case-head">
           <div class="case-meta"><span class="case-no">CASE FILE 01</span><span class="case-type">CAPSTONE</span></div>
-          <h3>AniKwento</h3>
+          <h3>AniKwento:<span class="case-title-sub">AI-Powered Tales</span></h3>
           <p class="case-role">SYSTEM DEVELOPMENT, DATABASE DESIGN &amp; QUALITY ASSURANCE</p>
         </header>
 
         <div class="case-body">
           <div class="case-gallery">
-            <button class="gallery-item gallery-main" type="button" data-lightbox-group="anikwento" data-full="images/anikwento.jpg" data-caption="AniKwento — AI-powered storytelling platform" aria-label="Expand AniKwento image 1">
-              <img src="images/anikwento.jpg" alt="AniKwento preview 1" loading="lazy" decoding="async">
+            <button class="gallery-item gallery-main" type="button" data-lightbox-group="anikwento" data-full="images/anikwento.jpg" data-caption="AniKwento: AI-Powered Tales — landing page" aria-label="Expand AniKwento: AI-Powered Tales image 1">
+              <img src="images/anikwento.jpg" alt="AniKwento: AI-Powered Tales landing page" loading="lazy" decoding="async">
               <span class="expand-tag">EXPAND ↗</span>
             </button>
             <div class="gallery-thumbs">
-              <button class="gallery-item gallery-thumb" type="button" data-lightbox-group="anikwento" data-full="images/anikwento2.jpg" data-caption="AniKwento — interface preview 2" aria-label="Expand AniKwento image 2"><img src="images/anikwento2.jpg" alt="AniKwento preview 2" loading="lazy" decoding="async"></button>
-              <button class="gallery-item gallery-thumb" type="button" data-lightbox-group="anikwento" data-full="images/anikwento3.jpg" data-caption="AniKwento — interface preview 3" aria-label="Expand AniKwento image 3"><img src="images/anikwento3.jpg" alt="AniKwento preview 3" loading="lazy" decoding="async"></button>
-              <button class="gallery-item gallery-thumb" type="button" data-lightbox-group="anikwento" data-full="images/anikwento4.jpg" data-caption="AniKwento — interface preview 4" aria-label="Expand AniKwento image 4"><img src="images/anikwento4.jpg" alt="AniKwento preview 4" loading="lazy" decoding="async"></button>
-              <button class="gallery-item gallery-thumb" type="button" data-lightbox-group="anikwento" data-full="images/anikwento5.jpg" data-caption="AniKwento — interface preview 5" aria-label="Expand AniKwento image 5"><img src="images/anikwento5.jpg" alt="AniKwento preview 5" loading="lazy" decoding="async"></button>
+              <button class="gallery-item gallery-thumb" type="button" data-lightbox-group="anikwento" data-full="images/anikwento2.jpg" data-caption="AniKwento: AI-Powered Tales — interface preview 2" aria-label="Expand AniKwento: AI-Powered Tales image 2"><img src="images/anikwento2.jpg" alt="AniKwento: AI-Powered Tales preview 2" loading="lazy" decoding="async"></button>
+              <button class="gallery-item gallery-thumb" type="button" data-lightbox-group="anikwento" data-full="images/anikwento3.jpg" data-caption="AniKwento: AI-Powered Tales — interface preview 3" aria-label="Expand AniKwento: AI-Powered Tales image 3"><img src="images/anikwento3.jpg" alt="AniKwento: AI-Powered Tales preview 3" loading="lazy" decoding="async"></button>
+              <button class="gallery-item gallery-thumb" type="button" data-lightbox-group="anikwento" data-full="images/anikwento4.jpg" data-caption="AniKwento: AI-Powered Tales — interface preview 4" aria-label="Expand AniKwento: AI-Powered Tales image 4"><img src="images/anikwento4.jpg" alt="AniKwento: AI-Powered Tales preview 4" loading="lazy" decoding="async"></button>
+              <button class="gallery-item gallery-thumb" type="button" data-lightbox-group="anikwento" data-full="images/anikwento5.jpg" data-caption="AniKwento: AI-Powered Tales — interface preview 5" aria-label="Expand AniKwento: AI-Powered Tales image 5"><img src="images/anikwento5.jpg" alt="AniKwento: AI-Powered Tales preview 5" loading="lazy" decoding="async"></button>
             </div>
             <p class="gallery-caption"><span>FIG. 01</span><span>Landing page, story reader, and teacher dashboard — five views</span></p>
           </div>
 
           <div class="case-copy">
             <div class="case-block"><span class="kicker">THE PROBLEM</span><p>Traditional storytelling can struggle to keep young learners engaged in today's digital environment, while teachers spend significant time preparing interactive and age-appropriate learning materials.</p></div>
-            <div class="case-block"><span class="kicker">THE SOLUTION</span><p>AniKwento is an AI-powered educational storytelling platform that helps teachers create interactive, personalized stories for kindergarten learners.</p></div>
+            <div class="case-block"><span class="kicker">THE SOLUTION</span><p>AniKwento: AI-Powered Tales is an AI-powered educational storytelling platform that helps teachers create interactive, personalized stories for grade school learners.</p></div>
             <div class="case-block"><span class="kicker">MY PART</span><p>Worked on system development, system design, database design, technical documentation, and QA. Built Teacher Profiles frontend features with HTML, CSS, JavaScript, and PHP, designed relational database structures, and produced ER diagrams, UML diagrams, and flowcharts.</p></div>
-            <div class="case-block"><span class="kicker">WHAT I LEARNED</span><p>AniKwento strengthened my system development, database design, and QA skills. I learned to carry a feature from requirements and data modeling through implementation and testing — and how much clear ER/UML documentation helps a team reason about the system.</p></div>
+            <div class="case-block"><span class="kicker">WHAT I LEARNED</span><p>AniKwento: AI-Powered Tales strengthened my system development, database design, and QA skills. I learned to carry a feature from requirements and data modeling through implementation and testing — and how much clear ER/UML documentation helps a team reason about the system.</p></div>
             <div class="tech-tags">
               <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>SQL</span>
             </div>
@@ -551,7 +607,7 @@
   <div class="footer-brand">
     <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
       <path d="M24 2 45 13v22L24 46 3 35V13L24 2Z" stroke="currentColor" stroke-width="1.3"/>
-      <path d="m24 15 9 9-9 9-9-9 9-9Z" fill="currentColor"/>
+      <text x="24" y="29.5" text-anchor="middle" font-family="'Josefin Sans', sans-serif" font-size="14" font-weight="600" letter-spacing="0.5" style="fill:var(--cream)">AJ</text>
     </svg>
     <span>©2026 Aaron Jay V. Dalawampu<br>Designed &amp; developed by me.</span>
   </div>
