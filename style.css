@@ -1635,22 +1635,59 @@ body.lightbox-open { overflow: hidden; }
 .cs-gallery .expand-tag { opacity: 1; transform: none; }
 
 .cs-copy {
-  max-width: 76ch;
-  color: var(--cream-50);
-  font-size: 17px;
-  line-height: 1.8;
+  max-width: 68ch;
+  color: var(--cream-70);
+  font-size: 17.5px;
+  line-height: 1.75;
 }
-.cs-copy + .cs-copy { margin-top: 12px; }
+.cs-copy + .cs-copy { margin-top: 10px; }
 .cs-copy strong { color: var(--cream); font-weight: 500; }
-.cs-list { list-style: none; max-width: 76ch; margin-top: 16px; }
+.cs-list { list-style: none; max-width: 68ch; margin-top: 14px; }
 .cs-list li {
   position: relative;
-  padding: 11px 0 11px 26px;
+  padding: 10px 0 10px 26px;
   border-top: 1px solid var(--line);
-  color: var(--cream-50);
-  font-size: 16px;
+  color: var(--cream-70);
+  font-size: 16.5px;
+  line-height: 1.55;
 }
 .cs-list li::before { content: "◆"; position: absolute; left: 2px; top: 13px; font-size: 7px; color: var(--accent); }
+
+/* Case study: tighter section rhythm and grouped feature list */
+.case-study .cs-hero { padding-bottom: clamp(36px, 4.5vw, 58px); }
+.case-study .chapter {
+  padding-top: clamp(38px, 4vw, 58px);
+  padding-bottom: clamp(38px, 4vw, 58px);
+}
+.case-study .chapter-head {
+  margin-bottom: clamp(18px, 2.2vw, 28px);
+  padding-bottom: clamp(12px, 1.4vw, 18px);
+}
+.case-study .chapter::before { top: 10px; font-size: clamp(90px, 12vw, 160px); }
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+}
+.feature-group {
+  padding: 18px 20px 10px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+.feature-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  color: var(--yellow);
+}
+.feature-group .cs-list { max-width: none; margin-top: 0; }
+.feature-group .cs-list li { padding: 9px 0 9px 20px; font-size: 15px; line-height: 1.5; }
+.feature-group .cs-list li:first-child { border-top: 0; }
+.feature-group .cs-list li::before { left: 0; top: 12px; }
+
 .cs-back-wrap { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter) 70px; }
 .cs-back { margin-top: 10px; }
 
